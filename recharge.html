@@ -1,66 +1,91 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>充值开卡教程</title><style>body{font-family:system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;margin:0;background:#0b1220;color:#e8eefc;line-height:1.7}
-.wrap{max-width:920px;margin:auto;padding:24px 18px 60px}.card{background:#141e33;border:1px solid #26365c;border-radius:16px;padding:22px;margin:16px 0}
-.btn{display:inline-block;background:#22c55e;color:#04150a;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:16px}
-.warn{background:#3a2f0b;border-color:#8a6d1a}.note{background:#0d2b1d;border-color:#1d5c3d;border-radius:12px;padding:12px 16px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:680px){.grid{grid-template-columns:1fr}}
-.num{display:inline-block;background:#22c55e;color:#04150a;border-radius:50%;width:28px;height:28px;text-align:center;line-height:28px;font-weight:700;margin-right:8px}
-.gate{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-radius:16px;border:1px solid #26365c}.gate>div{padding:28px}
-.ad{background:linear-gradient(135deg,#16a34a,#0ea5e9)}input{padding:13px;border-radius:10px;border:1px solid #334;width:85%;font-size:16px}
-@media(max-width:680px){.gate{grid-template-columns:1fr}}h1{font-size:30px}h2{margin-top:0}.big{font-size:34px;font-weight:800;color:#fbbf24}
-.kv{display:flex;gap:24px;flex-wrap:wrap}.kv div{flex:1;min-width:140px}ol li,ul li{margin:8px 0}code{background:#0b1220;padding:2px 8px;border-radius:6px;color:#7dd3fc}
-.bankcard{background:linear-gradient(135deg,#1e3a8a,#0ea5e9);border-radius:18px;padding:26px;max-width:480px;font-family:monospace}
+<title>国际卡充值开卡教程</title><style>*{box-sizing:border-box}body{font-family:system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;margin:0;background:linear-gradient(180deg,#eef4fb,#f7fafc);color:#16233a;line-height:1.7}
+.wrap{max-width:960px;margin:auto;padding:28px 18px 60px}.logo{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#16a34a,#0ea5e9);color:#fff;font-size:30px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;box-shadow:0 8px 20px rgba(22,163,74,.3)}
+.center{text-align:center}.small{letter-spacing:3px;color:#64748b;font-size:12px}h1{font-size:32px;margin:8px 0}.sub{color:#475569}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;margin:16px 0;box-shadow:0 4px 16px rgba(15,23,42,.05)}
+.btn{display:inline-block;background:linear-gradient(135deg,#16a34a,#22c55e);color:#fff;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:16px;box-shadow:0 6px 16px rgba(22,163,74,.35)}
+.btn2{background:#fff;color:#15803d;border:2px solid #22c55e;box-shadow:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:720px){.grid,.grid3{grid-template-columns:1fr}}
+.badge{display:inline-block;background:#16a34a;color:#fff;border-radius:10px;padding:2px 12px;font-weight:800;margin-right:10px}
+.warn{background:#fef9c3;border:1px solid #facc15;border-radius:14px;padding:14px 18px;margin:14px 0}
+.service{background:linear-gradient(135deg,#14532d,#166534);color:#fff;border-radius:18px;padding:22px;margin:16px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.service .btn{background:#fff;color:#14532d}
+.gate{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-radius:20px;box-shadow:0 10px 30px rgba(15,23,42,.12);margin-top:40px}
+.gate>div{padding:32px}.gate .left{background:#fff}.ad{background:linear-gradient(135deg,#16a34a,#0ea5e9);color:#fff}
+input{padding:14px;border-radius:12px;border:1px solid #cbd5e1;width:85%;font-size:16px}
+@media(max-width:680px){.gate{grid-template-columns:1fr}}
+.bankcard{background:linear-gradient(135deg,#111827,#1e3a8a);color:#fff;border-radius:20px;padding:28px;max-width:520px;font-family:monospace;box-shadow:0 12px 28px rgba(15,23,42,.3)}
+.step{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:14px;padding:16px}.step b{color:#15803d}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:20px;margin:16px 0}summary{cursor:pointer;font-weight:700}
+.toggle{display:flex;gap:12px;flex-wrap:wrap}.toggle button{flex:1;padding:16px;border-radius:14px;border:2px solid #e2e8f0;background:#fff;font-size:16px;font-weight:700;cursor:pointer}
+.toggle button.on{border-color:#22c55e;background:#f0fdf4;color:#15803d}
+code{background:#f1f5f9;padding:2px 8px;border-radius:6px;color:#0369a1}ol li,ul li{margin:8px 0}
+.foot{text-align:center;color:#94a3b8;font-size:12px;letter-spacing:2px;margin-top:40px}
+.path{background:#0f172a;color:#e2e8f0;border-radius:14px;padding:16px;text-align:center}
 </style></head><body><div class="wrap">
-<h1>第二部分：充值开卡教程</h1>
-<p>整体逻辑：欧易买USDT → 提币到支付卡账户 → 充值到账 → 开卡 → 拿卡号消费。下面一步步来。</p>
+<p><a href="index.html">← 返回首页</a></p>
+<div class="center"><div class="logo">P</div><p class="small">CARD TOP-UP · ACTIVATION GUIDE</p><h1>国际卡充值开卡教程</h1>
+<p class="sub">从资金准备到开通国际支付卡，按照流程一步步完成。</p></div>
 
-<div class="card"><h2>01 开卡前登录所需平台</h2>
-<div class="grid"><div><p><b>国际支付卡平台</b></p><p><a class="btn" href="https://wap.roogoo.store/register?inviteCode=7s3hmb">wap.roogoo.store ↗</a></p></div>
-<div><p><b>欧易 OKX</b></p><p><a class="btn" href="https://www.okx.com/join/JFKKFRBS">www.okx.com ↗</a></p></div></div>
-<div class="note">⚠ 两个平台都要实名，证件照片只上传官网，不要发给任何个人。</div></div>
+<details><summary>✦ 整体开卡逻辑图（有兴趣了解的可点击展开，可跳过）＋</summary>
+<div class="grid3" style="margin-top:16px">
+<div class="step"><b>STEP 01</b><p>打开欧易平台 · C2C购买U</p></div>
+<div class="step"><b>STEP 02</b><p>微信/支付宝付款，资金转入欧易</p></div>
+<div class="step"><b>STEP 03</b><p>欧易平台内转换U到资金账户</p></div>
+<div class="step"><b>STEP 04</b><p>提币至国际卡支付平台，等待到账</p></div>
+<div class="step"><b>STEP 05</b><p>资金到账后开通乐享Ⅱ卡</p></div></div>
+<p class="path">资金路径：微信/支付宝 → 欧易购买U → 转换U → 国际卡平台 → 开通乐享Ⅱ卡 → 去消费平台用卡</p>
+<p class="center">↓ 往下滑，跟着教程开通国际卡吧 ↓</p></details>
 
-<div class="card"><h2>02 开卡图解演示（文字版）</h2>
-<h3>第一步：注册支付卡账户</h3>
-<ol><li>打开魔法，点教程首页的【点击前往注册】按钮（邀请码自动带入）。</li>
-<li>填邮箱 → 点【发送验证码】→ 填邮箱收到的验证码 → 设置密码。</li>
-<li>邀请码一栏确认是 <code>7s3hmb</code>，看到金色提示「邀请码已生效」再提交。</li>
-<li>勾选协议 → 【创建账号】。</li>
-<li>按提示完成实名：选身份证或护照 → 拍照上传 → 人脸识别 → 等待审核通过。</li></ol>
-<h3>第二步：在欧易买USDT</h3>
-<ol><li>登录欧易，首页点【C2C买币】或【快捷买币】。</li>
-<li>选USDT，金额填约160元人民币（约21U，多买1-2U防汇损）。</li>
-<li>选商家付款（支付宝/微信/银行卡），付款后点【我已付款】，等商家放币。</li>
-<li>USDT到账后在【资产】里能看到。</li></ol>
-<h3>第三步：把USDT充进支付卡</h3>
-<ol><li>打开支付卡平台，点【充值】→ 选USDT → 选链（推荐TRC20，手续费低）→ 复制充值地址。</li>
-<li>回欧易：【资产】→【提币】→ 选USDT → 粘贴地址 → 链选TRC20（必须和充值页一致，选错链钱会丢）→ 金额填21U以上 → 确认提币。</li>
-<li>等几分钟链上确认，支付卡余额到账。</li></ol>
-<div class="note">备注：提币有少量手续费和汇损，所以买的时候多备1-2U，保证到账大于20U才能激活。</div>
-<h3>第四步：开卡</h3>
-<ol><li>支付卡平台点【开卡】→ 选乐享II卡（美国Visa）。</li>
-<li>确认首充21U：10U保证金冻结 + 11U可用余额，首次开卡0费用。</li>
-<li>确认后出卡号，去【卡片详情】查看卡号/到期日/CVV，截图保存。</li></ol>
-<h3>第五步：消费</h3>
-<ol><li>在ChatGPT等服务付款页选银行卡支付，填卡号、到期日、CVV、姓名拼音。</li>
-<li>前7天0费率，先付大额订阅最划算。</li>
-<li>余额不足时回平台【充值】再充USDT即可。</li></ol></div>
+<div class="card"><h2><span class="badge">01</span>开卡前登录所需平台</h2><p class="sub">点击对应的按钮，打开登录页面。</p>
+<div class="grid">
+<a class="btn center" style="padding:20px" href="https://wap.roogoo.store/register?inviteCode=7s3hmb">一、国际支付卡平台 ↗<br><small>wap.roogoo.store</small></a>
+<a class="btn btn2 center" style="padding:20px" href="https://www.okx.com/join/JFKKFRBS">二、欧易（OKX）平台 ↗<br><small>www.okx.com</small></a></div>
+<div class="warn">注意：一共就使用到2个平台，正常浏览器+魔法上网即可操作，推荐下载对应APP；苹果手机要美区ID，安卓去官网下载安装包。</div></div>
 
-<div class="card"><h2>03 卡片工作原理</h2>
-<p>把欧易理解成支付宝中转：人民币换成USDT（数字美元），充进支付卡变成美元余额，消费时Visa网络扣款。保证金10U是平台防拒付的押金，注销满1个月退回。</p></div>
+<div class="card"><h2><span class="badge">02</span>国际支付卡开卡图解演示</h2>
+<p class="sub">教程为APP步骤，网页浏览器也可以，大体步骤一样。</p>
+<div class="toggle"><button id="tImg" class="on" type="button">① 图解版教程<br><small>分步图解 · 一步一图</small></button>
+<button id="tTxt" type="button">② 文字版教程<br><small>按步骤阅读操作</small></button></div>
+<div id="imgVer">
+<h3>第一大步：先将手里的钱充值到欧易平台并完成转换</h3>
+<div class="grid3"><div class="step"><b>① 买U</b><p>欧易首页【C2C买币】，选USDT，金额约160元（约21U，多备1-2U防汇损）。</p></div>
+<div class="step"><b>② 付款</b><p>选商家用支付宝/微信付款，点【我已付款】，等待放币到账。</p></div>
+<div class="step"><b>③ 转换</b><p>【资产】→资金账户，确认USDT余额无误。</p></div></div>
+<h3>第二大步：将欧易余额充值到国际卡片平台</h3>
+<div class="grid3"><div class="step"><b>① 复制地址</b><p>卡片平台【充值】选USDT选TRC20链，复制充值地址。</p></div>
+<div class="step"><b>② 提币</b><p>欧易【资产】→【提币】粘贴地址，链选TRC20，金额21U以上。</p></div>
+<div class="step"><b>③ 等到账</b><p>币种、网络、地址必须完全一致，填错无法找回。几分钟到账。</p></div></div>
+<h3>第三大步：余额到账开通国际卡（乐享Ⅱ）</h3>
+<div class="grid3"><div class="step"><b>① 选卡</b><p>卡片平台【开卡】选乐享Ⅱ卡（美国Visa）。</p></div>
+<div class="step"><b>② 确认</b><p>首充21U=10U保证金+11U可用，首次开卡0费用。</p></div>
+<div class="step"><b>③ 查看卡面</b><p>开通成功后【卡片详情】看卡号/到期日/CVV，截图保存。</p></div></div></div>
+<div id="txtVer" style="display:none">
+<ol><li>打开欧易APP或网页，登录账户（没账号点上方按钮注册）。</li>
+<li>【C2C买币】购买USDT约21U以上，付款后等商家放币，到资金账户确认余额。</li>
+<li>卡片平台【充值】选USDT、TRC20链，复制地址；欧易【提币】粘贴地址，链选TRC20，金额大于20U，确认提币。</li>
+<li>等待到账，卡片平台【开卡】选乐享Ⅱ，确认21U（10U保证金+11U可用）开通。</li>
+<li>【卡片详情】查看卡号/到期日/CVV，去消费平台付款，前7天0费率先付大额订阅。</li></ol></div></div>
 
-<div class="card"><h2>04 卡片核心规则</h2>
-<ul><li>首次充值大于20U才能激活，建议21U</li>
-<li>用邀请码7s3hmb：0开卡费 + 7天0费率 + 返现1美元</li>
-<li>7天后消费费率2.6%，最低0.3美元/笔；月费0.5美元</li>
-<li>注销约4.99U，满1个月退10U保证金</li>
-<li>费用以平台最新规则为准</li></ul></div>
+<div class="service"><div><h3 style="margin:0">需要帮助？AI工具服务</h3><p style="margin:4px 0">GPT / Codex / Claude / Gemini 简报与答疑</p></div><span class="btn">联系客服咨询</span></div>
 
-<div class="card"><h2>05 新手避坑指南</h2>
-<ol><li>余额留1-2美元余量，刚好够会因费率扣款失败。</li>
-<li>关连续包月，防忘记的自动续费。</li>
-<li>支付失败别反复点，先查余额和费率。</li>
-<li>提币链必须一致：充值页选TRC20，欧易提币也选TRC20。</li>
-<li>用多少充多少，别放闲钱；卡号CVV别发给任何人。</li>
-<li>任何私聊代开卡、代实名的都是骗局，资料只填官网。</li></ol></div>
-<p><a href="index.html">← 返回教程首页</a></p>
-</div></body></html>
+<div class="card"><h2>后期需要提取余额 / 注销卡片？</h2>
+<p class="sub">查看余额提取、卡片注销及资金转回操作指南。</p>
+<p><a class="btn btn2" href="refund.html">前往退款 / 注销资金转回页面 →</a></p></div>
+
+<div class="card"><h2><span class="badge">03</span>卡片工作原理</h2>
+<p>支付宝或微信付款到欧易并转换，欧易再付款到虚拟卡平台，然后虚拟卡付款到需要购物的平台。</p></div>
+<div class="card"><h2><span class="badge">04</span>卡片核心规则</h2>
+<p>国外卡有跨境手续费、货币兑换费，支付不要把钱算得刚刚好，须保证卡片余额＞付款金额+杂费，一般保留1-2美金在卡上，避免交易失败产生失败手续费。7天后费率2.6%最低0.3美元/笔，月费0.5美元。</p></div>
+<div class="card"><h2><span class="badge">05</span>第一次用国际卡的用户避坑指南</h2>
+<ol><li>卡上不要留过多的钱，用多少充多少，别怕麻烦。</li>
+<li>海外平台订阅大多连续包月，记得主动关闭，避免余额不足仍交易产生失败手续费。</li>
+<li>支付不成功先看交易记录，如有失败手续费请停止支付、询问客服是否支持该平台，处理完毕再支付，切勿疯狂多次支付。</li>
+<li>开卡考试内容要熟记，保持良好用卡习惯。提币链必须一致，填错无法找回。</li></ol></div>
+<p class="foot">INTERNATIONAL PAYMENT CARD · RECHARGE & ACTIVATION GUIDE</p>
+</div><script>
+var a=document.getElementById('tImg'),b=document.getElementById('tTxt');
+a.onclick=function(){document.getElementById('imgVer').style.display='block';document.getElementById('txtVer').style.display='none';a.className='on';b.className=''};
+b.onclick=function(){document.getElementById('imgVer').style.display='none';document.getElementById('txtVer').style.display='block';b.className='on';a.className=''};
+</script></body></html>

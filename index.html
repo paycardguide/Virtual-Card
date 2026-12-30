@@ -1,64 +1,64 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>国际支付卡 · 开通指南</title><style>body{font-family:system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;margin:0;background:#0b1220;color:#e8eefc;line-height:1.7}
-.wrap{max-width:920px;margin:auto;padding:24px 18px 60px}.card{background:#141e33;border:1px solid #26365c;border-radius:16px;padding:22px;margin:16px 0}
-.btn{display:inline-block;background:#22c55e;color:#04150a;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:16px}
-.warn{background:#3a2f0b;border-color:#8a6d1a}.note{background:#0d2b1d;border-color:#1d5c3d;border-radius:12px;padding:12px 16px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:680px){.grid{grid-template-columns:1fr}}
-.num{display:inline-block;background:#22c55e;color:#04150a;border-radius:50%;width:28px;height:28px;text-align:center;line-height:28px;font-weight:700;margin-right:8px}
-.gate{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-radius:16px;border:1px solid #26365c}.gate>div{padding:28px}
-.ad{background:linear-gradient(135deg,#16a34a,#0ea5e9)}input{padding:13px;border-radius:10px;border:1px solid #334;width:85%;font-size:16px}
-@media(max-width:680px){.gate{grid-template-columns:1fr}}h1{font-size:30px}h2{margin-top:0}.big{font-size:34px;font-weight:800;color:#fbbf24}
-.kv{display:flex;gap:24px;flex-wrap:wrap}.kv div{flex:1;min-width:140px}ol li,ul li{margin:8px 0}code{background:#0b1220;padding:2px 8px;border-radius:6px;color:#7dd3fc}
-.bankcard{background:linear-gradient(135deg,#1e3a8a,#0ea5e9);border-radius:18px;padding:26px;max-width:480px;font-family:monospace}
-</style></head><body><div class="wrap">
-<div id="gate" class="gate"><div><h2>教程访问</h2><p>输入访问密码进入教程</p><input id="pw" type="password" placeholder="访问密码"><p><button class="btn" id="goBtn" type="button">验证并进入教程</button></p><p id="err" style="color:#f87171"></p></div>
+<title>国际支付卡 · 开通指南</title><style>*{box-sizing:border-box}body{font-family:system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;margin:0;background:linear-gradient(180deg,#eef4fb,#f7fafc);color:#16233a;line-height:1.7}
+.wrap{max-width:960px;margin:auto;padding:28px 18px 60px}.logo{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#16a34a,#0ea5e9);color:#fff;font-size:30px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;box-shadow:0 8px 20px rgba(22,163,74,.3)}
+.center{text-align:center}.small{letter-spacing:3px;color:#64748b;font-size:12px}h1{font-size:32px;margin:8px 0}.sub{color:#475569}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:22px;margin:16px 0;box-shadow:0 4px 16px rgba(15,23,42,.05)}
+.btn{display:inline-block;background:linear-gradient(135deg,#16a34a,#22c55e);color:#fff;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:16px;box-shadow:0 6px 16px rgba(22,163,74,.35)}
+.btn2{background:#fff;color:#15803d;border:2px solid #22c55e;box-shadow:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:720px){.grid,.grid3{grid-template-columns:1fr}}
+.badge{display:inline-block;background:#16a34a;color:#fff;border-radius:10px;padding:2px 12px;font-weight:800;margin-right:10px}
+.warn{background:#fef9c3;border:1px solid #facc15;border-radius:14px;padding:14px 18px;margin:14px 0}
+.service{background:linear-gradient(135deg,#14532d,#166534);color:#fff;border-radius:18px;padding:22px;margin:16px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.service .btn{background:#fff;color:#14532d}
+.gate{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-radius:20px;box-shadow:0 10px 30px rgba(15,23,42,.12);margin-top:40px}
+.gate>div{padding:32px}.gate .left{background:#fff}.ad{background:linear-gradient(135deg,#16a34a,#0ea5e9);color:#fff}
+input{padding:14px;border-radius:12px;border:1px solid #cbd5e1;width:85%;font-size:16px}
+@media(max-width:680px){.gate{grid-template-columns:1fr}}
+.bankcard{background:linear-gradient(135deg,#111827,#1e3a8a);color:#fff;border-radius:20px;padding:28px;max-width:520px;font-family:monospace;box-shadow:0 12px 28px rgba(15,23,42,.3)}
+.step{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:14px;padding:16px}.step b{color:#15803d}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:20px;margin:16px 0}summary{cursor:pointer;font-weight:700}
+.toggle{display:flex;gap:12px;flex-wrap:wrap}.toggle button{flex:1;padding:16px;border-radius:14px;border:2px solid #e2e8f0;background:#fff;font-size:16px;font-weight:700;cursor:pointer}
+.toggle button.on{border-color:#22c55e;background:#f0fdf4;color:#15803d}
+code{background:#f1f5f9;padding:2px 8px;border-radius:6px;color:#0369a1}ol li,ul li{margin:8px 0}
+.foot{text-align:center;color:#94a3b8;font-size:12px;letter-spacing:2px;margin-top:40px}
+.path{background:#0f172a;color:#e2e8f0;border-radius:14px;padding:16px;text-align:center}
+</style></head><body><div class="wrap"><div id="gate" class="gate"><div class="left"><h2>教程访问</h2><p>输入访问密码进入教程</p><input id="pw" type="password" placeholder="访问密码"><p><button class="btn" id="goBtn" type="button">验证并进入教程</button></p><p id="err" style="color:#dc2626"></p></div>
 <div class="ad"><h2>🤖 AI工具服务</h2><p>GPT / Codex / Claude / Gemini</p><p>✓ 每日行业简报<br>✓ AI工具答疑<br>✓ 自动化搭建</p><p>联系客服咨询</p></div></div>
 <div id="main" style="display:none">
-<p style="letter-spacing:2px;opacity:.7">PAYMENT GUIDE · CARD ACTIVATION</p>
-<h1>国际支付卡 开通教学</h1><p>请按顺序阅读操作，不要跳步。全部流程约10-20分钟，订ChatGPT / Claude / Gemini、美区App Store、海外网站付款都能用。</p>
-
-<h2>01 必须注册的账户</h2>
+<div class="center"><div class="logo">P</div><p class="small">PAYMENT GUIDE</p><h1>国际支付卡开通指南</h1>
+<p class="sub">注册账户、完成验证、充值开卡，一步步带你开通国际支付卡。</p></div>
 <div class="grid">
-<div class="card"><p><span class="num">1</span><b>注册国际支付卡账户</b></p>
-<p>打开魔法（网络工具），点下面按钮进入注册页面。邀请码已自动带入，注册页看到金色提示「邀请码已生效」才算成功：0开卡费 + 7天0费率 + 开卡返现1美元。不用邀请码开卡要收4.99美元。</p>
-<p><a class="btn" href="https://wap.roogoo.store/register?inviteCode=7s3hmb">点击前往注册 ↗</a></p>
-<p>【完成后返回本教程，继续往下看】</p></div>
-<div class="card"><p><span class="num">2</span><b>注册欧易（OKX）账户</b></p>
-<p>充值要用USDT，欧易是买USDT的地方，理解成「支付宝中转站」：人民币→USDT→充进支付卡。已有欧易/币安账户的跳过这步。</p>
-<p><a class="btn" href="https://www.okx.com/join/JFKKFRBS">点击前往注册 ↗</a></p>
-<p>【完成后返回本教程，继续往下看】</p></div>
-</div>
+<a class="btn center" style="padding:24px" href="https://wap.roogoo.store/register?inviteCode=7s3hmb">注册国际支付卡<br><small>0开卡费+7天0费率，开始注册 →</small></a>
+<a class="btn btn2 center" style="padding:24px" href="https://www.okx.com/join/JFKKFRBS">注册欧易平台<br><small>购买U充值到卡片平台 →</small></a></div>
 
-<div class="card warn"><h2>02 国际支付卡申请说明</h2>
-<p>这张卡是美国Visa虚拟卡，可以绑GPT / Claude / Gemini / 美区App Store等海外订阅。卡里是美元余额，消费时自动扣。</p>
-<div class="kv"><div><p class="big">21U</p><p>首次充值建议金额<br>10U保证金冻结 + 11U可用余额</p></div>
-<div><p class="big">0元</p><p>首次开卡费<br>（用邀请码7s3hmb）</p></div>
-<div><p class="big">≈5U</p><p>注销费用约4.99U<br>注销满1个月退回10U保证金</p></div></div>
-<p>注意：充值必须大于20U才能激活开卡，充21U最稳妥，多充的都在可用余额里，不浪费。</p></div>
+<div class="card"><h2><span class="badge">01</span>注册国际支付卡账户</h2>
+<p class="sub">完成注册与实名验证后，即可进入充值开卡流程。</p>
+<div class="grid3">
+<div class="step"><b>👤 注册账户</b><p>使用邮箱完成注册，设置登录密码。邀请码确认是 <code>7s3hmb</code>，看到金色提示才生效。</p></div>
+<div class="step"><b>🪪 实名验证</b><p>按平台要求提交身份证/护照，完成人脸认证。资料只填官网。</p></div>
+<div class="step"><b>🛡 账户激活</b><p>验证通过后激活账户，即可进行充值与开卡。</p></div></div>
+<div class="warn">⚠ 注意：两个平台都需要实名认证。首次充值建议21U（10U保证金+11U可用），大于20U才能激活开卡；首次开卡0费用，注销约4.99U，注销满1个月退保证金。</div></div>
 
-<h2>03 操作注意事项</h2>
+<div class="service"><div><h3 style="margin:0">需要帮助？AI工具服务</h3><p style="margin:4px 0">GPT / Codex / Claude / Gemini 简报与答疑</p></div><span class="btn">联系客服咨询</span></div>
+
+<div class="card"><h2><span class="badge">02</span>账户充值与开卡教程</h2>
+<p class="sub">注册并完成实名后，按照教程完成充值、转换与开卡操作。</p>
+<p><a class="btn" href="recharge.html">进入充值开卡教程 →</a></p></div>
+
+<div class="card"><h2><span class="badge">03</span>卡片信息示例</h2>
+<p class="sub">开卡成功后，在卡片平台查看卡号、有效期与CVV，用于国际平台支付。</p>
+<div class="bankcard"><p>4413 **** **** 8888</p><p>YOUR NAME &nbsp;&nbsp; VISA Platinum</p><p>Valid Thru 03/30 &nbsp; CVV 000</p></div>
 <div class="grid">
-<div class="card"><p><b>⚠ 打不开网站</b></p><p>先开魔法，东南亚节点最佳（新加坡/香港）。还打不开换浏览器或清缓存再试。</p></div>
-<div class="card"><p><b>⚠ 正规卡需实名</b></p><p>开卡要身份证/护照实名+人脸，资料只填官网，任何人私聊让你发证件照片的都是骗子。</p></div>
-<div class="card"><p><b>⚠ 小额使用</b></p><p>虚拟卡有冻卡/停服风险，用多少充多少，别把闲钱长期放里面。</p></div>
-<div class="card"><p><b>⚠ 前7天0费率</b></p><p>注册后7天内消费0手续费，先把大额订阅（年付/Pro）付掉最划算。之后消费费率2.6%，最低0.3美元/笔，月费0.5美元。</p></div>
-</div>
-<p style="text-align:center"><a class="btn" href="recharge.html">→ 点这里，进入国际支付卡开卡流程 ←<br>第二部分：充值开卡教程</a></p>
+<div class="step"><b>卡号</b><p>支付时填写完整16位卡号，注意核对位数。</p></div>
+<div class="step"><b>有效期</b><p>按月/年格式填写，例如03/30。</p></div>
+<div class="step"><b>CVV安全码</b><p>三位安全码，勿泄露给他人。</p></div>
+<div class="step"><b>持卡人姓名</b><p>填写卡片平台显示的英文姓名（拼音）。</p></div></div></div>
 
-<div class="card"><h2>04 国际支付卡信息说明</h2>
-<div class="bankcard"><p>YOUR NAME</p><p style="font-size:20px;letter-spacing:2px">4000 0000 0000 0000</p><p>Valid Thru 12/29 &nbsp; CVV 123 &nbsp; VISA</p></div>
-<ul><li><b>卡号</b>：16位数字，付款时填这个</li>
-<li><b>到期日 Valid Thru</b>：月/年格式，如12/29</li>
-<li><b>CVV安全码</b>：3位数字，付款验证用，千万别发给别人</li>
-<li>姓名填开卡实名拼音，账单地址按App内显示填</li></ul>
-<p>开卡成功后在App【卡片详情】里查看，截图保存到相册。</p></div>
-
-<div class="card"><h2>05 常见问题</h2>
-<p><b>Q：充值多久到账？</b><br>USDT链上确认后几分钟到账，选TRC20链手续费低。</p>
-<p><b>Q：支付失败怎么办？</b><br>先查余额够不够（含费率），余额留1-2美元余量；别反复点支付，会重复扣费预授权。</p>
-<p><b>Q：怎么关自动续费？</b><br>在订阅的服务里关连续包月，或在卡App里冻结卡片。</p>
-<p><b>Q：保证金能退吗？</b><br>注销卡片满1个月、无新账单后退回10U保证金。</p></div>
-<p style="opacity:.7">利益披露：用本页链接注册，你得0开卡费等优惠，作者得平台邀请奖励。虚拟卡有风险，小额使用，费用以平台最新规则为准。</p>
-</div></div>
-<script>document.getElementById('goBtn').addEventListener('click',function(){var v=document.getElementById('pw').value.trim();if(v==='8888'){document.getElementById('gate').style.display='none';document.getElementById('main').style.display='block';window.scrollTo(0,0)}else{document.getElementById('err').textContent='密码错误，请重新输入'}});document.getElementById('pw').addEventListener('keydown',function(e){if(e.key==='Enter'){document.getElementById('goBtn').click()}});</script>
-</body></html>
+<div class="card"><h2><span class="badge">04</span>常见问题</h2>
+<p><b>Q：充值多久到账？</b> USDT链上确认后几分钟，选TRC20链手续费低。</p>
+<p><b>Q：支付失败？</b> 先查余额（含费率留1-2美元余量），别反复点支付。</p>
+<p><b>Q：前7天0费率怎么用？</b> 先付大额订阅最划算，之后费率2.6%最低0.3美元/笔，月费0.5美元。</p></div>
+<p class="sub">利益披露：用本页链接注册，你得优惠，作者得平台邀请奖励。虚拟卡有冻卡/停服风险，小额使用，费用以平台最新规则为准。</p>
+<p class="foot">INTERNATIONAL PAYMENT CARD · REGISTRATION GUIDE</p>
+</div></div><script>document.getElementById('goBtn').addEventListener('click',function(){var v=document.getElementById('pw').value.trim();if(v==='8888'){document.getElementById('gate').style.display='none';document.getElementById('main').style.display='block';window.scrollTo(0,0)}else{document.getElementById('err').textContent='密码错误，请重新输入'}});document.getElementById('pw').addEventListener('keydown',function(e){if(e.key==='Enter'){document.getElementById('goBtn').click()}});</script></body></html>
